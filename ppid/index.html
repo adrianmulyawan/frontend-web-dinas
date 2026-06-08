@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPID - DPMD</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top bg-emerald-700 nav-blur py-0">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between w-100 py-2">
+        <a class="navbar-brand d-flex align-items-center gap-2 py-0" href="../index.html">
+          <img src="../img/logo.png" alt="Logo DPMD" height="40" />
+          <div class="d-none d-sm-block">
+            <span class="fw-bold text-white">DPMD</span>
+            <small class="d-block text-white" style="opacity:0.8; font-size:0.65rem; line-height:1.2;">Dinas Pemberdayaan<br />Masyarakat dan Desa</small>
+          </div>
+        </a>
+        <div class="d-none d-lg-flex align-items-center gap-3 ms-auto text-white text-sm">
+          <div class="d-flex align-items-center gap-1">
+            <i class="bi bi-envelope-fill"></i>
+            <span>info@dpmd.com</span>
+          </div>
+          <div class="d-flex align-items-center gap-1">
+            <i class="bi bi-telephone-fill"></i>
+            <span>(021) 12345678</span>
+          </div>
+        </div>
+        <button class="navbar-toggler border-0 p-2 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Toggle navigation">
+          <i class="bi bi-list text-white fs-2 lh-1"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto w-100 justify-content-end gap-1 pt-2 pt-lg-0 border-top border-white border-opacity-10">
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../index.html">Beranda</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link text-white px-3 dropdown-toggle" href="#" role="button">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="../profil/badan.html">Badan</a></li>
+              <li><a class="dropdown-item" href="../profil/sotk.html">Struktur Organisasi</a></li>
+              <li><a class="dropdown-item" href="../profil/pejabat.html">Pejabat</a></li>
+              <li><a class="dropdown-item" href="../profil/pegawai.html">Pegawai</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../program/index.html">Program</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link text-white px-3 dropdown-toggle" href="#" role="button">Publikasi</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="../publikasi/index.html">Berita</a></li>
+              <li><a class="dropdown-item" href="../publikasi/index.html">Pengumuman</a></li>
+              <li><a class="dropdown-item" href="../publikasi/hukum.html">Produk Hukum</a></li>
+              <li><a class="dropdown-item" href="../publikasi/dokumen.html">Dokumen</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../bumdes/index.html">BUMDes</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../unduh/index.html">Unduh</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3 active" href="index.html">PPID</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../pelayanan/index.html">Pelayanan</a></li>
+          <li class="nav-item" id="theme-toggle">
+            <a class="nav-link text-white px-3" href="#" role="button" aria-label="Toggle theme">
+              <i class="bi bi-moon-fill"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE OFFCAVNAS ===== -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header bg-emerald-800">
+      <div class="d-flex align-items-center gap-2">
+        <img src="../img/logo.png" alt="Logo DPMD" height="32" />
+        <span class="fw-bold text-white">DPMD</span>
+      </div>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body bg-emerald-700 p-0">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../index.html"><i class="bi bi-house-fill me-2"></i>Beranda</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10 dropdown-toggle d-flex justify-content-between align-items-center" href="#" role="button">
+            <span><i class="bi bi-info-circle-fill me-2"></i>Profil</span>
+          </a>
+          <ul class="dropdown-menu bg-emerald-800 border-0 rounded-0 position-static">
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/badan.html">Badan</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/sotk.html">Struktur Organisasi</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/pejabat.html">Pejabat</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/pegawai.html">Pegawai</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../program/index.html"><i class="bi bi-journal-text me-2"></i>Program</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10 dropdown-toggle d-flex justify-content-between align-items-center" href="#" role="button">
+            <span><i class="bi bi-megaphone-fill me-2"></i>Publikasi</span>
+          </a>
+          <ul class="dropdown-menu bg-emerald-800 border-0 rounded-0 position-static">
+            <li><a class="dropdown-item text-white py-2 px-5" href="../publikasi/index.html">Berita</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../publikasi/index.html">Pengumuman</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../publikasi/hukum.html">Produk Hukum</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../publikasi/dokumen.html">Dokumen</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../bumdes/index.html"><i class="bi bi-building me-2"></i>BUMDes</a></li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../unduh/index.html"><i class="bi bi-download me-2"></i>Unduh</a></li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10 active" href="index.html"><i class="bi bi-info-square-fill me-2"></i>PPID</a></li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../pelayanan/index.html"><i class="bi bi-person-lines-fill me-2"></i>Pelayanan</a></li>
+        <li class="nav-item" id="theme-toggle-mobile">
+          <a class="nav-link text-white px-4 py-3" href="#" role="button" aria-label="Toggle theme">
+            <i class="bi bi-moon-fill me-2"></i>Tema Gelap/Terang
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero-gradient text-white position-relative overflow-hidden">
+    <div class="container py-5">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-2">
+          <li class="breadcrumb-item"><a href="../index.html" class="text-emerald-200 text-decoration-none">Beranda</a></li>
+          <li class="breadcrumb-item active text-white" aria-current="page">PPID</li>
+        </ol>
+      </nav>
+      <h1 class="display-5 fw-bold text-shadow mb-2">Layanan PPID</h1>
+      <p class="fs-6 text-emerald-100">Pejabat Pengelola Informasi dan Dokumentasi DPMD</p>
+    </div>
+  </section>
+
+  <!-- ===== SUB NAV ===== -->
+  <div class="bg-white border-bottom border-slate-200 sticky-top" style="top:56px;z-index:1020;">
+    <div class="container">
+      <nav class="d-flex gap-1 overflow-auto">
+        <a href="#profil-ppid" class="whitespace-nowrap px-4 py-3 text-sm fw-medium text-emerald-700 border-bottom border-emerald-700 text-decoration-none">Profil PPID</a>
+        <a href="#tata-cara" class="whitespace-nowrap px-4 py-3 text-sm fw-medium text-slate-500 hover-text-emerald-600 border-bottom border-transparent text-decoration-none">Tata Cara</a>
+        <a href="#sop" class="whitespace-nowrap px-4 py-3 text-sm fw-medium text-slate-500 hover-text-emerald-600 border-bottom border-transparent text-decoration-none">SOP</a>
+        <a href="#pengadaan" class="whitespace-nowrap px-4 py-3 text-sm fw-medium text-slate-500 hover-text-emerald-600 border-bottom border-transparent text-decoration-none">Pengadaan Barang/Jasa</a>
+        <a href="#dip" class="whitespace-nowrap px-4 py-3 text-sm fw-medium text-slate-500 hover-text-emerald-600 border-bottom border-transparent text-decoration-none">Daftar Informasi Publik</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===== PROFIL PPID ===== -->
+  <section id="profil-ppid" class="py-5">
+    <div class="container">
+      <div class="card border-0 shadow-sm rounded-2xl p-4 p-md-5">
+        <h2 class="fs-2 fw-bold text-slate-900 mb-4">Profil PPID</h2>
+        <div class="text-slate-600 lh-lg">
+          <p>Pejabat Pengelola Informasi dan Dokumentasi (PPID) Dinas Pemberdayaan Masyarakat dan Desa dibentuk berdasarkan Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik.</p>
+          <p>PPID DPMD bertugas melaksanakan pengelolaan, penyimpanan, dokumentasi, dan penyediaan informasi publik di lingkungan DPMD. Masyarakat berhak untuk memperoleh informasi publik secara cepat, tepat, dan biaya ringan.</p>
+        </div>
+        <div class="mt-4 p-4 bg-emerald-50 rounded-xl border border-emerald-200">
+          <h3 class="fw-semibold text-slate-900 mb-2">Kontak PPID</h3>
+          <ul class="list-unstyled text-sm text-slate-600 d-flex flex-column gap-1 mb-0">
+            <li><span class="fw-medium">Pejabat PPID:</span> [Nama Pejabat]</li>
+            <li><span class="fw-medium">Email:</span> ppid@dpmd-kab.go.id</li>
+            <li><span class="fw-medium">Telepon:</span> (0265) 1234567</li>
+            <li><span class="fw-medium">Jam Layanan:</span> Senin - Jumat, 08.00 - 16.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TATA CARA ===== -->
+  <section id="tata-cara" class="pb-5">
+    <div class="container">
+      <div class="card border-0 shadow-sm rounded-2xl p-4 p-md-5">
+        <h2 class="fs-2 fw-bold text-slate-900 mb-4">Tata Cara Permohonan Informasi</h2>
+        <div class="d-flex flex-column gap-4">
+          <div class="d-flex gap-3">
+            <div class="flex-shrink-0 w-10 h-10 bg-emerald-100 text-emerald-700 rounded-xl d-flex align-items-center justify-content-center fw-bold">1</div>
+            <div>
+              <h3 class="fw-semibold text-slate-900 fs-6">Ajukan Permohonan</h3>
+              <p class="text-sm text-slate-600">Pemohon mengajukan permohonan informasi secara tertulis melalui surat, email, atau datang langsung ke kantor PPID DPMD.</p>
+            </div>
+          </div>
+          <div class="d-flex gap-3">
+            <div class="flex-shrink-0 w-10 h-10 bg-emerald-100 text-emerald-700 rounded-xl d-flex align-items-center justify-content-center fw-bold">2</div>
+            <div>
+              <h3 class="fw-semibold text-slate-900 fs-6">Verifikasi</h3>
+              <p class="text-sm text-slate-600">PPID memverifikasi kelengkapan identitas pemohon dan kejelasan informasi yang diminta.</p>
+            </div>
+          </div>
+          <div class="d-flex gap-3">
+            <div class="flex-shrink-0 w-10 h-10 bg-emerald-100 text-emerald-700 rounded-xl d-flex align-items-center justify-content-center fw-bold">3</div>
+            <div>
+              <h3 class="fw-semibold text-slate-900 fs-6">Pencarian Informasi</h3>
+              <p class="text-sm text-slate-600">PPID melakukan pencarian dan pengumpulan informasi yang dimohonkan.</p>
+            </div>
+          </div>
+          <div class="d-flex gap-3">
+            <div class="flex-shrink-0 w-10 h-10 bg-emerald-100 text-emerald-700 rounded-xl d-flex align-items-center justify-content-center fw-bold">4</div>
+            <div>
+              <h3 class="fw-semibold text-slate-900 fs-6">Pemberian Jawaban</h3>
+              <p class="text-sm text-slate-600">PPID memberikan jawaban berupa pemberian informasi yang dimohon atau penolakan tertulis disertai alasan, paling lambat 10 hari kerja sejak permohonan diterima.</p>
+            </div>
+          </div>
+        </div>
+        <div class="mt-4 p-4 bg-amber-50 border border-amber-200 rounded-xl">
+          <div class="d-flex align-items-start gap-3">
+            <i class="bi bi-info-circle text-amber-600 fs-5 flex-shrink-0"></i>
+            <div>
+              <p class="text-sm fw-medium text-amber-800 mb-1">Permohonan Informasi Online</p>
+              <p class="text-sm text-amber-700 mb-1">Ajukan permohonan informasi secara online melalui tautan berikut:</p>
+              <a href="#" class="text-emerald-link fw-medium text-sm">
+                ppid.dpmd-kab.go.id/permohonan
+                <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOP ===== -->
+  <section id="sop" class="pb-5">
+    <div class="container">
+      <div class="card border-0 shadow-sm rounded-2xl p-4 p-md-5">
+        <h2 class="fs-2 fw-bold text-slate-900 mb-4">SOP PPID</h2>
+        <p class="text-slate-600 mb-4">Standar Operasional Prosedur (SOP) Pelayanan Informasi Publik di lingkungan DPMD.</p>
+        <div class="d-flex flex-column gap-3">
+          <div class="d-flex align-items-center justify-content-between p-3 bg-slate-50 rounded-xl border border-slate-200">
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-file-text text-slate-400 fs-5"></i>
+              <span class="text-sm fw-medium text-slate-700">SOP Permohonan Informasi Publik</span>
+            </div>
+            <a href="#" class="text-emerald-link fw-medium text-sm">
+              Unduh <i class="bi bi-download ms-1"></i>
+            </a>
+          </div>
+          <div class="d-flex align-items-center justify-content-between p-3 bg-slate-50 rounded-xl border border-slate-200">
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-file-text text-slate-400 fs-5"></i>
+              <span class="text-sm fw-medium text-slate-700">SOP Pengelolaan Informasi Publik</span>
+            </div>
+            <a href="#" class="text-emerald-link fw-medium text-sm">
+              Unduh <i class="bi bi-download ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PENGADAAN ===== -->
+  <section id="pengadaan" class="pb-5">
+    <div class="container">
+      <div class="card border-0 shadow-sm rounded-2xl p-4 p-md-5">
+        <h2 class="fs-2 fw-bold text-slate-900 mb-4">Informasi Pengadaan Barang/Jasa</h2>
+        <p class="text-slate-600 mb-4">Informasi mengenai pengadaan barang dan jasa di lingkungan DPMD.</p>
+        <div class="d-flex align-items-center justify-content-between p-3 bg-slate-50 rounded-xl border border-slate-200">
+          <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-file-text text-slate-400 fs-5"></i>
+            <span class="text-sm fw-medium text-slate-700">Dokumen Pengadaan Tahun 2026</span>
+          </div>
+          <a href="#" class="text-emerald-link fw-medium text-sm">
+            Unduh <i class="bi bi-download ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIP ===== -->
+  <section id="dip" class="pb-5">
+    <div class="container">
+      <div class="card border-0 shadow-sm rounded-2xl p-4 p-md-5">
+        <h2 class="fs-2 fw-bold text-slate-900 mb-4">Daftar Informasi Publik</h2>
+        <p class="text-slate-600 mb-4">Daftar informasi publik yang tersedia dan dapat diakses oleh masyarakat.</p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover mb-0">
+            <thead class="bg-slate-50">
+              <tr>
+                <th class="fw-semibold text-slate-700">No</th>
+                <th class="fw-semibold text-slate-700">Jenis Informasi</th>
+                <th class="fw-semibold text-slate-700 d-none d-md-table-cell">Kategori</th>
+                <th class="fw-semibold text-slate-700">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="text-slate-500">1</td>
+                <td class="text-slate-900 fw-medium">Profil Dinas</td>
+                <td class="text-slate-500 d-none d-md-table-cell">Informasi Wajib</td>
+                <td><span class="badge bg-green-100 text-green-700">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td class="text-slate-500">2</td>
+                <td class="text-slate-900 fw-medium">Laporan Kinerja</td>
+                <td class="text-slate-500 d-none d-md-table-cell">Informasi Wajib</td>
+                <td><span class="badge bg-green-100 text-green-700">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td class="text-slate-500">3</td>
+                <td class="text-slate-900 fw-medium">Data BUMDes</td>
+                <td class="text-slate-500 d-none d-md-table-cell">Informasi Wajib</td>
+                <td><span class="badge bg-green-100 text-green-700">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td class="text-slate-500">4</td>
+                <td class="text-slate-900 fw-medium">Dokumen Pengadaan</td>
+                <td class="text-slate-500 d-none d-md-table-cell">Informasi Dikecualikan</td>
+                <td><span class="badge bg-amber-100 text-amber-700">Terbatas</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-emerald-900 text-white py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="../images/kab_landak.png" alt="Logo Kabupaten" height="48" />
+            <div class="ps-3 border-start border-white border-opacity-10">
+              <h5 class="fw-bold mb-0">DPMD</h5>
+              <small class="opacity-75">Dinas Pemberdayaan Masyarakat dan Desa<br />Kabupaten Landak</small>
+            </div>
+          </div>
+          <p class="small opacity-75 mb-0">
+            Dinas Pemberdayaan Masyarakat dan Desa (DPMD) berkomitmen untuk mewujudkan desa yang mandiri, maju, dan sejahtera melalui berbagai program pemberdayaan.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3">Navigasi</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="../index.html" class="text-white text-decoration-none opacity-75 hover-text-white">Beranda</a></li>
+            <li><a href="../profil/badan.html" class="text-white text-decoration-none opacity-75 hover-text-white">Profil</a></li>
+            <li><a href="../program/index.html" class="text-white text-decoration-none opacity-75 hover-text-white">Program</a></li>
+            <li><a href="../publikasi/index.html" class="text-white text-decoration-none opacity-75 hover-text-white">Publikasi</a></li>
+            <li><a href="../bumdes/index.html" class="text-white text-decoration-none opacity-75 hover-text-white">BUMDes</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="fw-bold mb-3">Layanan</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="../unduh/index.html" class="text-white text-decoration-none opacity-75 hover-text-white">Unduh Dokumen</a></li>
+            <li><a href="index.html" class="text-white text-decoration-none opacity-75 hover-text-white">PPID</a></li>
+            <li><a href="../pelayanan/index.html" class="text-white text-decoration-none opacity-75 hover-text-white">Pelayanan Publik</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="fw-bold mb-3">Kontak</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li class="d-flex align-items-center gap-2 opacity-75">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Jl. Contoh No. 123, Jakarta</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 opacity-75">
+              <i class="bi bi-envelope-fill"></i>
+              <span>info@dpmd.com</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 opacity-75">
+              <i class="bi bi-telephone-fill"></i>
+              <span>(021) 12345678</span>
+            </li>
+          </ul>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="w-9 h-9 bg-emerald-800 rounded-circle d-flex align-items-center justify-content-center text-white text-decoration-none hover-bg-emerald-700" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="#" class="w-9 h-9 bg-emerald-800 rounded-circle d-flex align-items-center justify-content-center text-white text-decoration-none hover-bg-emerald-700" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="#" class="w-9 h-9 bg-emerald-800 rounded-circle d-flex align-items-center justify-content-center text-white text-decoration-none hover-bg-emerald-700" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4 border-white border-opacity-10" />
+      <div class="text-center small opacity-50">
+        &copy; 2026 DPMD - Dinas Pemberdayaan Masyarakat dan Desa. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button id="scrollToTop" class="btn btn-emerald-600 d-none position-fixed bottom-0 end-0 mb-4 me-4 rounded-circle d-flex align-items-center justify-content-center" style="width:44px;height:44px;z-index:1040;" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up text-white"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sections = document.querySelectorAll('#profil-ppid, #tata-cara, #sop, #pengadaan, #dip');
+      var navLinks = document.querySelectorAll('.sticky-top a[href^="#"]');
+      function activateTab(id) {
+        navLinks.forEach(function (link) {
+          var href = link.getAttribute('href').replace('#', '');
+          link.className = link.className.replace(/text-\w+-\d+/g, '').replace(/border-\w+-\d+/g, '').trim();
+          if (href === id) {
+            link.classList.add('text-emerald-700', 'border-bottom', 'border-emerald-700');
+            link.classList.remove('text-slate-500', 'border-transparent');
+          } else {
+            link.classList.add('text-slate-500', 'border-bottom', 'border-transparent');
+            link.classList.remove('text-emerald-700', 'border-emerald-700');
+          }
+        });
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) activateTab(entry.target.id);
+        });
+      }, { rootMargin: '-100px 0px -60% 0px' });
+      sections.forEach(function (section) { observer.observe(section); });
+    });
+  </script>
+</body>
+</html>

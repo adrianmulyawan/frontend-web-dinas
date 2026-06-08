@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berita & Pengumuman - DPMD</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top bg-emerald-700 nav-blur py-0">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between w-100 py-2">
+        <a class="navbar-brand d-flex align-items-center gap-2 py-0" href="../index.html">
+          <img src="../img/logo.png" alt="Logo DPMD" height="40" />
+          <div class="d-none d-sm-block">
+            <span class="fw-bold text-white">DPMD</span>
+            <small class="d-block text-white" style="opacity:0.8; font-size:0.65rem; line-height:1.2;">Dinas Pemberdayaan<br />Masyarakat dan Desa</small>
+          </div>
+        </a>
+        <div class="d-none d-lg-flex align-items-center gap-3 ms-auto text-white text-sm">
+          <div class="d-flex align-items-center gap-1">
+            <i class="bi bi-envelope-fill"></i>
+            <span>info@dpmd.com</span>
+          </div>
+          <div class="d-flex align-items-center gap-1">
+            <i class="bi bi-telephone-fill"></i>
+            <span>(021) 12345678</span>
+          </div>
+        </div>
+        <button class="navbar-toggler border-0 p-2 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Toggle navigation">
+          <i class="bi bi-list text-white fs-2 lh-1"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto w-100 justify-content-end gap-1 pt-2 pt-lg-0 border-top border-white border-opacity-10">
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../index.html">Beranda</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link text-white px-3 dropdown-toggle" href="#" role="button">Profil</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="../profil/badan.html">Badan</a></li>
+              <li><a class="dropdown-item" href="../profil/sotk.html">Struktur Organisasi</a></li>
+              <li><a class="dropdown-item" href="../profil/pejabat.html">Pejabat</a></li>
+              <li><a class="dropdown-item" href="../profil/pegawai.html">Pegawai</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../program/index.html">Program</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link text-white px-3 dropdown-toggle active" href="#" role="button">Publikasi</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="../publikasi/index.html">Berita</a></li>
+              <li><a class="dropdown-item" href="../publikasi/index.html">Pengumuman</a></li>
+              <li><a class="dropdown-item" href="../publikasi/hukum.html">Produk Hukum</a></li>
+              <li><a class="dropdown-item" href="../publikasi/dokumen.html">Dokumen</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../bumdes/index.html">BUMDes</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../unduh/index.html">Unduh</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../ppid/index.html">PPID</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="../pelayanan/index.html">Pelayanan</a></li>
+          <li class="nav-item" id="theme-toggle">
+            <a class="nav-link text-white px-3" href="#" role="button" aria-label="Toggle theme">
+              <i class="bi bi-moon-fill"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE OFFCAVNAS ===== -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header bg-emerald-800">
+      <div class="d-flex align-items-center gap-2">
+        <img src="../img/logo.png" alt="Logo DPMD" height="32" />
+        <span class="fw-bold text-white">DPMD</span>
+      </div>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body bg-emerald-700 p-0">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../index.html"><i class="bi bi-house-fill me-2"></i>Beranda</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10 dropdown-toggle d-flex justify-content-between align-items-center" href="#" role="button">
+            <span><i class="bi bi-info-circle-fill me-2"></i>Profil</span>
+          </a>
+          <ul class="dropdown-menu bg-emerald-800 border-0 rounded-0 position-static">
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/badan.html">Badan</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/sotk.html">Struktur Organisasi</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/pejabat.html">Pejabat</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="../profil/pegawai.html">Pegawai</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../program/index.html"><i class="bi bi-journal-text me-2"></i>Program</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10 dropdown-toggle d-flex justify-content-between align-items-center" href="#" role="button">
+            <span><i class="bi bi-megaphone-fill me-2"></i>Publikasi</span>
+          </a>
+          <ul class="dropdown-menu bg-emerald-800 border-0 rounded-0 position-static">
+            <li><a class="dropdown-item text-white py-2 px-5" href="index.html">Berita</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="index.html">Pengumuman</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="hukum.html">Produk Hukum</a></li>
+            <li><a class="dropdown-item text-white py-2 px-5" href="dokumen.html">Dokumen</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../bumdes/index.html"><i class="bi bi-building me-2"></i>BUMDes</a></li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../unduh/index.html"><i class="bi bi-download me-2"></i>Unduh</a></li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../ppid/index.html"><i class="bi bi-info-square-fill me-2"></i>PPID</a></li>
+        <li class="nav-item"><a class="nav-link text-white px-4 py-3 border-bottom border-white border-opacity-10" href="../pelayanan/index.html"><i class="bi bi-person-lines-fill me-2"></i>Pelayanan</a></li>
+        <li class="nav-item" id="theme-toggle-mobile">
+          <a class="nav-link text-white px-4 py-3" href="#" role="button" aria-label="Toggle theme">
+            <i class="bi bi-moon-fill me-2"></i>Tema Gelap/Terang
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero-gradient text-white">
+    <div class="container py-5">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-3">
+          <li class="breadcrumb-item"><a href="../index.html" class="text-emerald-200 text-decoration-none">Beranda</a></li>
+          <li class="breadcrumb-item active text-white" aria-current="page">Berita & Pengumuman</li>
+        </ol>
+      </nav>
+      <h1 class="text-4xl fw-bold">Berita & Pengumuman</h1>
+      <p class="text-emerald-100 mt-2">Informasi terkini dari Dinas PMD</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTENT ===== -->
+  <section class="py-5">
+    <div class="container">
+      <!-- Filter -->
+      <div class="d-flex flex-wrap gap-3 mb-4">
+        <a href="index.html" class="px-4 py-2 bg-emerald-700 text-white text-sm fw-medium rounded-xl text-decoration-none">Semua</a>
+        <a href="?kategori=berita" class="px-4 py-2 bg-white border border-slate-200 text-slate-600 text-sm fw-medium rounded-xl text-decoration-none">Berita</a>
+        <a href="?kategori=pengumuman" class="px-4 py-2 bg-white border border-slate-200 text-slate-600 text-sm fw-medium rounded-xl text-decoration-none">Pengumuman</a>
+        <div class="flex-1 ms-auto" style="max-width:300px;">
+          <div class="input-group">
+            <span class="input-group-text bg-white border-slate-200"><i class="bi bi-search text-slate-400"></i></span>
+            <input type="text" class="form-control border-slate-200" placeholder="Cari berita..." />
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid -->
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <div class="card card-hover border-0 shadow-sm rounded-2xl h-100">
+            <div class="ratio ratio-4x3 bg-slate-100 rounded-top-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop&q=80" class="object-cover w-100 h-100" alt="Berita" />
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-emerald-100 text-emerald-700 align-self-start mb-2 rounded-pill">Berita</span>
+              <h5 class="fw-semibold text-slate-900">Pembinaan BUMDes Se-Kabupaten Tahun 2026</h5>
+              <p class="text-slate-500 text-sm flex-grow-1">Dinas PMD mengadakan pembinaan bagi pengelola BUMDes se-Kabupaten dalam rangka peningkatan kapasitas...</p>
+              <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top border-slate-100">
+                <span class="text-xs text-slate-400">3 Juni 2026</span>
+                <a href="detail.html" class="text-sm fw-medium text-emerald-700 text-decoration-none">Baca Selengkapnya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-hover border-0 shadow-sm rounded-2xl h-100">
+            <div class="ratio ratio-4x3 bg-slate-100 rounded-top-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=400&fit=crop&q=80" class="object-cover w-100 h-100" alt="Pengumuman" />
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-warning-subtle text-warning-emphasis align-self-start mb-2 rounded-pill">Pengumuman</span>
+              <h5 class="fw-semibold text-slate-900">Jadwal Seleksi Tenaga Pendamping Desa 2026</h5>
+              <p class="text-slate-500 text-sm flex-grow-1">Pengumuman resmi jadwal seleksi dan persyaratan tenaga pendamping profesional desa tahun 2026...</p>
+              <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top border-slate-100">
+                <span class="text-xs text-slate-400">1 Juni 2026</span>
+                <a href="detail.html" class="text-sm fw-medium text-emerald-700 text-decoration-none">Baca Selengkapnya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-hover border-0 shadow-sm rounded-2xl h-100">
+            <div class="ratio ratio-4x3 bg-slate-100 rounded-top-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop&q=80" class="object-cover w-100 h-100" alt="Berita" />
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-emerald-100 text-emerald-700 align-self-start mb-2 rounded-pill">Berita</span>
+              <h5 class="fw-semibold text-slate-900">Rapat Koordinasi Program P2MD Triwulan II</h5>
+              <p class="text-slate-500 text-sm flex-grow-1">Rapat koordinasi program pemberdayaan masyarakat desa triwulan II tahun 2026 digelar di Aula DPMD...</p>
+              <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top border-slate-100">
+                <span class="text-xs text-slate-400">28 Mei 2026</span>
+                <a href="detail.html" class="text-sm fw-medium text-emerald-700 text-decoration-none">Baca Selengkapnya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-hover border-0 shadow-sm rounded-2xl h-100">
+            <div class="ratio ratio-4x3 bg-slate-100 rounded-top-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop&q=80" class="object-cover w-100 h-100" alt="Berita" />
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-emerald-100 text-emerald-700 align-self-start mb-2 rounded-pill">Berita</span>
+              <h5 class="fw-semibold text-slate-900">Monitoring dan Evaluasi ADD Tahap I</h5>
+              <p class="text-slate-500 text-sm flex-grow-1">Tim DPMD melaksanakan monitoring dan evaluasi penyaluran Alokasi Dana Desa tahap I tahun 2026...</p>
+              <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top border-slate-100">
+                <span class="text-xs text-slate-400">25 Mei 2026</span>
+                <a href="detail.html" class="text-sm fw-medium text-emerald-700 text-decoration-none">Baca Selengkapnya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-hover border-0 shadow-sm rounded-2xl h-100">
+            <div class="ratio ratio-4x3 bg-slate-100 rounded-top-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=400&fit=crop&q=80" class="object-cover w-100 h-100" alt="Pengumuman" />
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-warning-subtle text-warning-emphasis align-self-start mb-2 rounded-pill">Pengumuman</span>
+              <h5 class="fw-semibold text-slate-900">Libur Pelayanan PPID Hari Libur Nasional</h5>
+              <p class="text-slate-500 text-sm flex-grow-1">Informasi jadwal libur pelayanan PPID dalam rangka hari libur nasional dan cuti bersama...</p>
+              <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top border-slate-100">
+                <span class="text-xs text-slate-400">20 Mei 2026</span>
+                <a href="detail.html" class="text-sm fw-medium text-emerald-700 text-decoration-none">Baca Selengkapnya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card card-hover border-0 shadow-sm rounded-2xl h-100">
+            <div class="ratio ratio-4x3 bg-slate-100 rounded-top-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop&q=80" class="object-cover w-100 h-100" alt="Berita" />
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-emerald-100 text-emerald-700 align-self-start mb-2 rounded-pill">Berita</span>
+              <h5 class="fw-semibold text-slate-900">Bimtek Siskeudes bagi Perangkat Desa</h5>
+              <p class="text-slate-500 text-sm flex-grow-1">Bimbingan teknis penggunaan Sistem Keuangan Desa (Siskeudes) bagi perangkat desa se-Kabupaten...</p>
+              <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top border-slate-100">
+                <span class="text-xs text-slate-400">18 Mei 2026</span>
+                <a href="detail.html" class="text-sm fw-medium text-emerald-700 text-decoration-none">Baca Selengkapnya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="d-flex align-items-center justify-content-between mt-4">
+        <span class="text-sm text-slate-500">Menampilkan 1-6 dari 12 data</span>
+        <nav>
+          <ul class="pagination pagination-sm mb-0">
+            <li class="page-item disabled"><span class="page-link border-slate-200 text-slate-400">&laquo;</span></li>
+            <li class="page-item active"><span class="page-link bg-emerald-700 border-emerald-700 text-white">1</span></li>
+            <li class="page-item"><a class="page-link border-slate-200 text-slate-600" href="#">2</a></li>
+            <li class="page-item"><a class="page-link border-slate-200 text-slate-600" href="#">&raquo;</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-emerald-900 text-white py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="../images/kab_landak.png" alt="Logo Kabupaten" height="48" />
+            <div class="ps-3 border-start border-white border-opacity-10">
+              <h5 class="fw-bold mb-0">DPMD</h5>
+              <small class="opacity-75">Dinas Pemberdayaan Masyarakat dan Desa<br />Kabupaten Landak</small>
+            </div>
+          </div>
+          <p class="small opacity-75 mb-0">
+            Dinas Pemberdayaan Masyarakat dan Desa (DPMD) berkomitmen untuk mewujudkan desa yang mandiri, maju, dan sejahtera melalui berbagai program pemberdayaan.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3">Navigasi</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="../index.html" class="text-white text-decoration-none opacity-75">Beranda</a></li>
+            <li><a href="../profil/badan.html" class="text-white text-decoration-none opacity-75">Profil</a></li>
+            <li><a href="../program/index.html" class="text-white text-decoration-none opacity-75">Program</a></li>
+            <li><a href="index.html" class="text-white text-decoration-none opacity-75">Publikasi</a></li>
+            <li><a href="../bumdes/index.html" class="text-white text-decoration-none opacity-75">BUMDes</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="fw-bold mb-3">Layanan</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="../unduh/index.html" class="text-white text-decoration-none opacity-75">Unduh Dokumen</a></li>
+            <li><a href="../ppid/index.html" class="text-white text-decoration-none opacity-75">PPID</a></li>
+            <li><a href="../pelayanan/index.html" class="text-white text-decoration-none opacity-75">Pelayanan Publik</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="fw-bold mb-3">Kontak</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li class="d-flex align-items-center gap-2 opacity-75"><i class="bi bi-geo-alt-fill"></i><span>Jl. Contoh No. 123, Jakarta</span></li>
+            <li class="d-flex align-items-center gap-2 opacity-75"><i class="bi bi-envelope-fill"></i><span>info@dpmd.com</span></li>
+            <li class="d-flex align-items-center gap-2 opacity-75"><i class="bi bi-telephone-fill"></i><span>(021) 12345678</span></li>
+          </ul>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="w-9 h-9 bg-emerald-800 rounded-circle d-flex align-items-center justify-content-center text-white text-decoration-none hover-bg-emerald-700" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="#" class="w-9 h-9 bg-emerald-800 rounded-circle d-flex align-items-center justify-content-center text-white text-decoration-none hover-bg-emerald-700" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="#" class="w-9 h-9 bg-emerald-800 rounded-circle d-flex align-items-center justify-content-center text-white text-decoration-none hover-bg-emerald-700" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4 border-white border-opacity-10" />
+      <div class="text-center small opacity-50">&copy; 2026 DPMD - Dinas Pemberdayaan Masyarakat dan Desa. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button id="scrollToTop" class="btn btn-emerald-600 d-none position-fixed bottom-0 end-0 mb-4 me-4 rounded-circle d-flex align-items-center justify-content-center" style="width:44px;height:44px;z-index:1040;" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up text-white"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
